@@ -1,25 +1,23 @@
 class Solution {
 public:
-    string expand(string &s, int left, int right) {
-        while (left >= 0 && right < s.size() && s[left] == s[right]) {
-            left--;
-            right++;
-        }
-        return s.substr(left + 1, right - left - 1);
-    }
-
     string longestPalindrome(string s) {
         string ans = "";
 
         for (int i = 0; i < s.size(); i++) {
-            // odd length
-            string odd = expand(s, i, i);
+            for (int j = i; j < s.size(); j++) {
 
-            // even length
-            string even = expand(s, i, i + 1);
+                int low = i;
+                int high = j;
 
-            if (odd.size() > ans.size()) ans = odd;
-            if (even.size() > ans.size()) ans = even;
+                while (low < high && s[low] == s[high]) {
+                    low++;
+                    high--;
+                }
+
+                if (low >= high && j - i + 1 > ans.size()) {
+                    ans = s.substr(i, j - i + 1);
+                }
+            }
         }
 
         return ans;
