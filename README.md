@@ -815,4 +815,8 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Rayyan-kra/https-github.com-Rayyan-kra-DSA-/tree/master/0069-sqrtx) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Rayyan-kra/https-github.com-Rayyan-kra-DSA-/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
