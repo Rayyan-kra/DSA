@@ -1,17 +1,23 @@
 class Solution {
 public:
     int numberOfSubstrings(string s) {
-        int count[3] = {0, 0, 0};
-        int i = 0;
-        int ans = 0;
+        int low = 0, ans = 0;
+        int a = 0, b = 0, c = 0;
 
-        for (int j = 0; j < s.size(); j++) {
-            count[s[j] - 'a']++;
+        for (int high = 0; high < s.size(); high++) {
 
-            while (count[0] > 0 && count[1] > 0 && count[2] > 0) {
-                ans += s.size() - j;
-                count[s[i] - 'a']--;
-                i++;
+            if (s[high] == 'a') a++;
+            else if (s[high] == 'b') b++;
+            else c++;
+
+            while (a > 0 && b > 0 && c > 0) {
+                ans += s.size() - high;
+
+                if (s[low] == 'a') a--;
+                else if (s[low] == 'b') b--;
+                else c--;
+
+                low++;
             }
         }
 
