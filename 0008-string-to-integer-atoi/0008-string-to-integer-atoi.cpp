@@ -1,32 +1,34 @@
 class Solution {
 public:
     int myAtoi(string s) {
-        int i = 0, sign = 1;
-        long long num = 0;
+        long long a = 0;   // use long long for safe accumulation
+        int t = s.size();
+        int sign = 1;
+        int i = 0;
 
-        while (i < s.size() && s[i] == ' ')
-            i++;
+        // skip spaces
+        while (i < t && s[i] == ' ') i++;
 
-        if (i < s.size() && s[i] == '-') {
-            sign = -1;
-            i++;
-        }
-        else if (i < s.size() && s[i] == '+') {
-            i++;
-        }
-
-        while (i < s.size() && s[i] >= '0' && s[i] <= '9') {
-            num = num * 10 + (s[i] - '0');
-
-            if (num * sign > INT_MAX)
-                return INT_MAX;
-
-            if (num * sign < INT_MIN)
-                return INT_MIN;
-
+        // check sign
+        if (i < t && (s[i] == '-' || s[i] == '+')) {
+            if (s[i] == '-') sign = -1;
             i++;
         }
 
-        return num * sign;
+        // convert digits
+        for (; i < t; i++) {
+            int digit = s[i] - '0';
+            if (digit >= 0 && digit <= 9) {
+                a = a * 10 + digit;
+
+                // prevent overflow
+                if (sign == 1 && a > INT_MAX) return INT_MAX;
+                if (sign == -1 && -a < INT_MIN) return INT_MIN;
+            } else {
+                break;
+            }
+        }
+
+        return (int)(a * sign);
     }
 };
