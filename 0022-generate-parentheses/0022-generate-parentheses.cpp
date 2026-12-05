@@ -1,25 +1,18 @@
 class Solution {
 public:
-    void helper(int n,vector<string> &ans,int i,int j,string temp){
-        if(n==i && n==j){
+    void helper(int i,int j,int n,string temp,vector<string>& ans){
+        if(i==n && j==n){
             ans.push_back(temp);
             return;
         }
-            if(i<n){
-                helper(n,ans,i+1,j,temp+ '(');
-                }
-                if(j<i){
-                    helper(n,ans,i,j+1,temp+ ')');
-                }
-            
-        
+       if(i<n){helper(i+1,j,n,temp+'(',ans);};
+       if(j<i){helper(i,j+1,n,temp+')',ans);}; 
     }
     vector<string> generateParenthesis(int n) {
+    int i=0,j=0;
     vector<string> ans;
-    string temp;
-    int i=0;
-    int j=0;
-    helper(n,ans,i,j,temp);
-    return ans;   
+    string temp="";
+    helper(i,j,n,temp,ans);
+    return ans;    
     }
 };
