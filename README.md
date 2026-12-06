@@ -290,6 +290,7 @@
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Rayyan-kra/https-github.com-Rayyan-kra-DSA-/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Rayyan-kra/https-github.com-Rayyan-kra-DSA-/tree/master/1248-count-number-of-nice-subarrays) |
 | [1903-largest-odd-number-in-string](https://github.com/Rayyan-kra/https-github.com-Rayyan-kra-DSA-/tree/master/1903-largest-odd-number-in-string) |
+| [1922-count-good-numbers](https://github.com/Rayyan-kra/https-github.com-Rayyan-kra-DSA-/tree/master/1922-count-good-numbers) |
 | [1927-sum-game](https://github.com/Rayyan-kra/https-github.com-Rayyan-kra-DSA-/tree/master/1927-sum-game) |
 | [2965-find-missing-and-repeated-values](https://github.com/Rayyan-kra/https-github.com-Rayyan-kra-DSA-/tree/master/2965-find-missing-and-repeated-values) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Rayyan-kra/https-github.com-Rayyan-kra-DSA-/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -736,6 +737,7 @@
 | [0060-permutation-sequence](https://github.com/Rayyan-kra/https-github.com-Rayyan-kra-DSA-/tree/master/0060-permutation-sequence) |
 | [0206-reverse-linked-list](https://github.com/Rayyan-kra/https-github.com-Rayyan-kra-DSA-/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Rayyan-kra/https-github.com-Rayyan-kra-DSA-/tree/master/0234-palindrome-linked-list) |
+| [1922-count-good-numbers](https://github.com/Rayyan-kra/https-github.com-Rayyan-kra-DSA-/tree/master/1922-count-good-numbers) |
 ## String Matching
 |  |
 | ------- |
