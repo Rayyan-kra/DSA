@@ -8,9 +8,9 @@ public:
         temp.push_back(nums[i]);
         helper(i+1,nums,temp,ans);
         temp.pop_back();
-        int j = i + 1;
+        int j = i+1;
 
-        while(j < nums.size() && nums[j] == nums[j-1]){
+        while(j < nums.size() && nums[j] == nums[i]){
         j++;
     }
         helper(j, nums, temp, ans);
